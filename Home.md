@@ -1,6 +1,6 @@
 Welcome to the sonic-pi-tutorial wiki!
 
-These are a collection of simple examples to help you use Sonic Pi. 
+These are a collection of simple worksheets to help you learn Sonic Pi. 
 
 1. [[First Sounds]]
 2. [[First Beats]]
