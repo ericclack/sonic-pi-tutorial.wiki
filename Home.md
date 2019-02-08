@@ -2,7 +2,8 @@ Welcome to the sonic-pi-tutorial wiki!
 
 These are a collection of simple examples to help you use Sonic Pi. 
 
-* [[First Sounds]]
-* [[First Beats]]
-* [[First Loops]]
-* [[Kicks and Snares]]
+1. [[First Sounds]]
+2. [[First Beats]]
+3. [[First Loops]]
+4. [[Kicks and Snares]]
+5. [[Melodies]]
