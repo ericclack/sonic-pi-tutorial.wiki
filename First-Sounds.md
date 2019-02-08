@@ -19,6 +19,7 @@ play 67
 ```
 
 What did you notice about those notes? Is that what you expected?
+
 ---
 ```
 play 60
@@ -28,4 +29,5 @@ play 67
 ```
 
 Notice what the sleep does. How would you add more commands to play a melody?
+
 ---
