@@ -1,4 +1,4 @@
-Type each block of code it and run it to hear how it sounds.
+Type each block of code, and press Run to hear how it sounds.
 
 ```
 sample :drum_bass_hard
