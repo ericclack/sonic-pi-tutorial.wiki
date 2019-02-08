@@ -16,7 +16,7 @@ use_bpm 105
 play_pattern_timed [60, 64, 71, 67, 71, 69, 71, 71], 
   [1, 0.5]
 ```
-Sound pretty much the same? The only difference is the notes are played longer to match the sleeps. Oh and less typing!
+Sound pretty much the same? The only difference is that each note is played long enough to match its sleep. Oh and less typing!
 
 ---
 ```
