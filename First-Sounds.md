@@ -1,4 +1,4 @@
-Type each block of code in one at a time and run to see how it sounds.
+Type each block of code, and press Run to hear how it sounds.
 
 ```
 play 60
