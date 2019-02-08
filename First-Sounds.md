@@ -28,6 +28,6 @@ play 64
 play 67
 ```
 
-Notice what the sleep does. How would you add more commands to play a melody?
+Notice what the sleep does. How would you add more `play` and `sleep` commands to play a melody? 
 
 ---
