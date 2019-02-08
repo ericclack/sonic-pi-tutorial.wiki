@@ -24,7 +24,7 @@ live_loop :drums do
 end
 ```
 ---
-Now try splitting the sleep 0.5 in half and adding another sample between the two new sleeps, for example:
+Now try splitting the `sleep 0.5` in half and adding another sample between the two new sleeps, for example:
 ```
 use_bpm 105
 
