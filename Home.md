@@ -7,3 +7,4 @@ These are a collection of simple worksheets to help you learn Sonic Pi.
 3. [[First Loops]]
 4. [[Kicks and Snares]]
 5. [[Melodies]]
+6. [[Drum Patterns]]
